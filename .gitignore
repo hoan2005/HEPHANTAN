@@ -1,0 +1,31 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets/
+credentials/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+
+# Build output and dependencies
+/target/
+/frontend/node_modules/
+/frontend/dist/
+
+# Logs
+*.log
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
